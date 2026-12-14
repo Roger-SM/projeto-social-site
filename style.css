@@ -1,13 +1,21 @@
 h1 {
     color: red;
-    margin-bottom: 10px;
     text-align: center;
+    border: solid 2px blueviolet;
+    border-radius: 10px;
+    width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: lightblue;
+    box-shadow: 3px 3px 5px gray;
+
 }
 
 h2 {
     color:blueviolet;
     margin-bottom: 20px;
     text-align: center;
+
 }
 
 h3 {
@@ -17,10 +25,20 @@ h3 {
 }
 
 header {
-    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;   
+    flex-direction: column; 
 }
 
 header p {
     text-align: left;
+}
+
+nav ul{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
 }
 
